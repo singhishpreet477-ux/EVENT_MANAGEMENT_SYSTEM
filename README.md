@@ -1,324 +1,229 @@
-# 🎟️ Eventora — Full Stack MERN Event Booking Platform
+# 📊 45-Day Data Analytics Internship Diary
+## Project: Event Booking System
 
-<div align="center">
-
-![Eventora Banner](https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&w=800)
-
-[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
-[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-
-**A production-ready Event Management & Ticket Booking System with OTP Verification, Role-Based Access Control, and Admin Analytics Dashboard.**
-
-</div>
+**Internship Role:** Data Analytics Intern  
+**Duration:** 45 Working Days  
+**Project Domain:** Event Management & Booking Analytics  
+**Primary Focus:** Data Analytics, Business Intelligence & Reporting
 
 ---
 
-## 📌 Table of Contents
+## 1. Project Overview
 
-- [Overview](#-overview)
-- [Features](#-features)
-- [System Flow](#-system-flow)
-- [Tech Stack](#-tech-stack)
-- [Project Structure](#-project-structure)
-- [Getting Started](#-getting-started)
-- [Environment Variables](#-environment-variables)
-- [API Endpoints](#-api-endpoints)
-- [Screenshots](#-screenshots)
-- [License](#-license)
+The Event Booking System is a platform where users can explore events, register for events, make bookings, and manage their reservations.
 
----
+The objective of this internship project is to analyze event booking data to understand customer behavior, booking trends, event popularity, revenue patterns, and platform performance.
 
-## 🌟 Overview
+### Project Objectives
 
-**Eventora** is a full-stack MERN application that allows users to browse events, request ticket bookings using secure **email OTP verification**, and track their booking status. Admins get a powerful dashboard to create events, manage bookings, confirm payments, and monitor platform analytics.
+- Analyze event booking and registration data.
+- Identify popular events and categories.
+- Understand customer booking patterns.
+- Analyze revenue and booking trends.
+- Identify cancellations and booking statuses.
+- Generate meaningful business insights.
+- Develop interactive dashboards and reports.
 
-> Built to demonstrate real-world patterns: JWT auth, OTP flow, role-based access, booking state machine, and admin analytics.
+## 2. Technology Stack
 
----
-
-## ✨ Features
-
-### 👤 User Features
-- Browse and search all available events
-- Request a ticket booking with seat selection
-- **Secure OTP verification** via email before booking is submitted
-- Personal dashboard to track booking status (Pending / Confirmed / Rejected)
-- View booking history and event details
-
-### 🛡️ Admin Features
-- Create, edit, and delete events with images
-- View all incoming booking requests
-- **Confirm or reject** bookings (approval workflow)
-- Auto-send confirmation email on approval
-- Analytics dashboard — Revenue, Confirmed Bookings, Pending Requests
-- Manage seats count dynamically on confirmation
-
-### 🔐 Auth & Security
-- JWT-based authentication with HTTP-only cookies
-- Role-based access control (`user` / `admin`)
-- bcryptjs password hashing
-- OTP expiry and single-use validation
+| Technology | Purpose |
+|---|---|
+| Python | Data analysis |
+| Pandas | Data manipulation |
+| NumPy | Numerical analysis |
+| Excel | Data analysis and reporting |
+| SQL | Database querying |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Power BI | Interactive dashboards |
+| Jupyter Notebook | Data analysis |
+| Git & GitHub | Version control |
 
 ---
 
-## 🔄 System Flow
+# 📅 45-Day Daily Internship Work Log
 
-### OTP Flow
-```
-User ──► Request OTP ──► Verify User ──► Generate OTP ──► Send OTP Email ──► Process Complete
-```
+## Week 1: Internship Orientation & Project Understanding
 
-### Booking Flow
-```
-User ──► Submit Booking ──► Validate OTP ──► Create Booking ──► Process Complete
-```
+**Day 01:** Introduction to the organization, internship objectives, and responsibilities.
 
-### Admin Flow
-```
-Admin ──► Confirm Booking ──► Update Seats ──► Send Confirmation Email ──► Process Complete
-```
+**Day 02:** Understanding the fundamentals of data analytics and its business applications.
 
-> The full flowchart with all three flows (OTPFLOW, BOOKINGFLOW, ADMINFLOW) is shown below:
+**Day 03:** Introduction to the Event Booking System and its business workflow.
 
-<img src="Flowchart.png" alt="Eventora System Flowchart — OTP Flow, Booking Flow, Admin Flow" width="100%" />
+**Day 04:** Studied the event booking lifecycle, including event creation, registration, booking, and cancellation.
+
+**Day 05:** Identified important analytical requirements and project objectives.
+
+## Week 2: Python Fundamentals for Data Analytics
+
+**Day 06:** Set up Python, VS Code, Jupyter Notebook, and required libraries.
+
+**Day 07:** Practiced Python variables, data types, operators, and conditional statements.
+
+**Day 08:** Worked with Python loops, functions, and data structures.
+
+**Day 09:** Studied file handling and CSV/JSON data formats.
+
+**Day 10:** Completed basic Python exercises related to data processing.
+
+## Week 3: Data Analysis Using Pandas and NumPy
+
+**Day 11:** Introduction to NumPy arrays and numerical operations.
+
+**Day 12:** Studied Pandas Series and DataFrames.
+
+**Day 13:** Imported event and booking datasets using Pandas.
+
+**Day 14:** Practiced filtering, sorting, grouping, and aggregation operations.
+
+**Day 15:** Performed initial data exploration and generated statistical summaries.
+
+## Week 4: Data Cleaning & SQL
+
+**Day 16:** Identified missing values in event and booking datasets.
+
+**Day 17:** Removed duplicate records and handled inconsistent data.
+
+**Day 18:** Standardized event dates, booking dates, and categorical fields.
+
+**Day 19:** Studied SQL queries, filtering, sorting, and aggregation.
+
+**Day 20:** Performed SQL-based analysis of event bookings and customer records.
+
+## Week 5: Exploratory Data Analysis (EDA)
+
+**Day 21:** Analyzed total events, bookings, and registered users.
+
+**Day 22:** Identified the most popular event categories.
+
+**Day 23:** Analyzed booking trends across different dates and months.
+
+**Day 24:** Examined booking statuses, including confirmed, pending, and cancelled bookings.
+
+**Day 25:** Generated initial analytical findings and documented important observations.
+
+## Week 6: Business Analytics & Data Visualization
+
+**Day 26:** Introduction to Matplotlib and Seaborn.
+
+**Day 27:** Created bar charts to compare event category popularity.
+
+**Day 28:** Developed line charts to visualize booking trends over time.
+
+**Day 29:** Analyzed event-wise booking distribution and customer participation.
+
+**Day 30:** Created visualizations to understand cancellation patterns and booking performance.
+
+## Week 7: Power BI Dashboard Development
+
+**Day 31:** Introduction to Power BI and its interface.
+
+**Day 32:** Imported event booking data into Power BI.
+
+**Day 33:** Performed data transformation using Power Query.
+
+**Day 34:** Created KPIs for total events, bookings, users, and revenue.
+
+**Day 35:** Developed interactive charts and dashboard filters.
+
+## Week 8: Advanced Analysis & Project Integration
+
+**Day 36:** Analyzed event performance based on booking volume.
+
+**Day 37:** Studied customer booking behavior and participation patterns.
+
+**Day 38:** Performed revenue analysis using available booking and payment data.
+
+**Day 39:** Compared event categories and identified high-performing events.
+
+**Day 40:** Integrated analytical findings into the project dashboard.
+
+## Week 9: Testing, Reporting & Final Presentation
+
+**Day 41:** Validated analytical results against the original booking dataset.
+
+**Day 42:** Reviewed dashboard calculations and corrected inconsistencies.
+
+**Day 43:** Prepared the final data analytics report with key findings.
+
+**Day 44:** Documented the complete analytical workflow and project methodology.
+
+**Day 45:** Presented the Event Booking System analytics project and completed the internship review.
 
 ---
 
-## 🛠️ Tech Stack
+# 📊 Key Business Metrics Analyzed
 
-| Layer | Technology |
-|-------|-----------|
-| **Frontend** | React 18, Vite, Tailwind CSS |
-| **Backend** | Node.js, Express.js |
-| **Database** | MongoDB, Mongoose |
-| **Auth** | JWT, bcryptjs |
-| **Email** | Nodemailer (OTP + Confirmation emails) |
-| **State Management** | React Context / useState |
-| **Routing** | React Router v6 |
+| Metric | Description |
+|---|---|
+| Total Events | Number of events available |
+| Total Bookings | Number of booking records |
+| Total Users | Number of registered users |
+| Confirmed Bookings | Successfully confirmed reservations |
+| Cancellation Rate | Percentage of cancelled bookings |
+| Popular Categories | Categories with the highest booking activity |
+| Event Performance | Bookings received by individual events |
+| Total Revenue | Revenue from confirmed paid bookings, where payment data is available |
+| Monthly Trends | Booking activity over time |
 
----
+## 3. Expected Project Deliverables
 
-## 📁 Project Structure
+1. Event Booking Dataset Analysis
+2. Data Cleaning and Preprocessing
+3. Exploratory Data Analysis (EDA)
+4. SQL-Based Business Analysis
+5. Event Performance Analysis
+6. Customer Booking Analysis
+7. Revenue and Cancellation Analysis
+8. Power BI Interactive Dashboard
+9. Final Project Report
 
-```
-EventStack/
-├── client/                          # React Frontend (Vite)
-│   ├── public/
-│   ├── src/
-│   │   ├── components/              # Reusable UI components
-│   │   │   ├── Navbar.jsx
-│   │   │   ├── EventCard.jsx
-│   │   │   ├── BookingModal.jsx
-│   │   │   └── OTPModal.jsx
-│   │   ├── pages/                   # Route-level pages
-│   │   │   ├── Home.jsx
-│   │   │   ├── Events.jsx
-│   │   │   ├── EventDetail.jsx
-│   │   │   ├── Dashboard.jsx        # User booking dashboard
-│   │   │   ├── Login.jsx
-│   │   │   ├── Register.jsx
-│   │   │   └── admin/
-│   │   │       ├── AdminDashboard.jsx
-│   │   │       ├── ManageEvents.jsx
-│   │   │       └── ManageBookings.jsx
-│   │   ├── context/                 # Auth context
-│   │   ├── utils/                   # Axios instance, helpers
-│   │   ├── App.jsx
-│   │   └── main.jsx
-│   ├── index.html
-│   ├── tailwind.config.js
-│   ├── postcss.config.js
-│   └── vite.config.js
+## 4. Suggested GitHub Repository Structure
+
+```text
+event-booking-data-analytics/
 │
-├── server/                          # Node.js + Express Backend
-│   ├── controllers/                 # Route handler logic
-│   │   ├── authController.js        # Register, Login, Logout
-│   │   ├── eventController.js       # CRUD for events
-│   │   ├── bookingController.js     # Booking request + confirm
-│   │   └── otpController.js         # OTP generation & validation
-│   ├── middleware/
-│   │   ├── authMiddleware.js        # JWT verify middleware
-│   │   └── adminMiddleware.js       # Admin role guard
-│   ├── models/
-│   │   ├── User.js                  # User schema (name, email, password, role)
-│   │   ├── Event.js                 # Event schema (title, date, venue, seats)
-│   │   └── Booking.js               # Booking schema (user, event, status, OTP)
-│   ├── routes/
-│   │   ├── authRoutes.js
-│   │   ├── eventRoutes.js
-│   │   ├── bookingRoutes.js
-│   │   └── otpRoutes.js
-│   ├── utils/
-│   │   └── sendEmail.js             # Nodemailer email utility
-│   ├── seed.js                      # Database seeder (users + events)
-│   ├── index.js                     # Express app entry point
-│   ├── .env
-│   └── package.json
+├── data/
+│   ├── raw/
+│   └── processed/
 │
+├── notebooks/
+│   ├── data_exploration.ipynb
+│   ├── data_cleaning.ipynb
+│   └── eda_analysis.ipynb
+│
+├── sql/
+│   └── booking_analysis.sql
+│
+├── analysis/
+│   ├── booking_analysis.py
+│   └── revenue_analysis.py
+│
+├── dashboard/
+│   └── event_booking_dashboard.pbix
+│
+├── reports/
+│   └── final_analysis_report.pdf
+│
+├── requirements.txt
 ├── .gitignore
-├── LICENSE
 └── README.md
 ```
 
----
+## 5. Final Internship Summary
 
-## 🚀 Getting Started
+During the 45-day Data Analytics Internship, the primary focus was on understanding, analyzing, and interpreting event booking data.
 
-### Prerequisites
+The project provided practical exposure to Python, Pandas, NumPy, SQL, Excel, Exploratory Data Analysis, data visualization, and Power BI.
 
-- Node.js >= 18.x
-- MongoDB (local or [MongoDB Atlas](https://www.mongodb.com/cloud/atlas))
-- npm or yarn
+The Event Booking System analytics project aimed to transform raw booking records into meaningful business insights that could help understand customer behavior, event popularity, booking performance, and revenue trends.
 
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/yourusername/eventora.git
-cd eventora
-```
-
-### 2. Setup the Server
-
-```bash
-cd server
-npm install
-```
-
-Create a `.env` file in `/server` (see [Environment Variables](#-environment-variables)).
-
-```bash
-# Seed the database with sample users & events
-node seed.js
-
-# Start the server
-npm run dev
-```
-
-Server runs at: `http://localhost:5000`
-
-### 3. Setup the Client
-
-```bash
-cd ../client
-npm install
-npm run dev
-```
-
-Client runs at: `http://localhost:5173`
+**Internship Duration:** 45 Working Days  
+**Project:** Event Booking System  
+**Role:** Data Analytics Intern  
+**Project Status:** Update based on actual implementation.
 
 ---
 
-## 🔑 Environment Variables
-
-Create a `.env` file inside the `/server` directory:
-
-```env
-# MongoDB
-MONGO_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/eventora
-
-# JWT
-JWT_SECRET=your_super_secret_jwt_key
-JWT_EXPIRE=7d
-
-# Email (Nodemailer — Gmail example)
-EMAIL_HOST=smtp.gmail.com
-EMAIL_PORT=587
-EMAIL_USER=your_email@gmail.com
-EMAIL_PASS=your_app_password
-
-# Server
-PORT=5000
-NODE_ENV=development
-
-# DNS (optional, for Mongoose)
-DNS_SERVERS=8.8.4.4,8.8.8.8
-```
-
-> For Gmail, generate an **App Password** from [Google Account Security](https://myaccount.google.com/security).
-
----
-
-## 📡 API Endpoints
-
-### Auth Routes — `/api/auth`
-| Method | Endpoint | Description | Access |
-|--------|----------|-------------|--------|
-| POST | `/register` | Register new user | Public |
-| POST | `/login` | Login & receive JWT | Public |
-| POST | `/logout` | Clear auth cookie | Private |
-
-### OTP Routes — `/api/otp`
-| Method | Endpoint | Description | Access |
-|--------|----------|-------------|--------|
-| POST | `/request` | Generate & email OTP | Private |
-| POST | `/verify` | Validate submitted OTP | Private |
-
-### Event Routes — `/api/events`
-| Method | Endpoint | Description | Access |
-|--------|----------|-------------|--------|
-| GET | `/` | Get all events | Public |
-| GET | `/:id` | Get single event | Public |
-| POST | `/` | Create event | Admin |
-| PUT | `/:id` | Update event | Admin |
-| DELETE | `/:id` | Delete event | Admin |
-
-
-281### Booking Routes — `/api/bookings`
-| Method | Endpoint | Description | Access |
-|--------|----------|-------------|--------|
-| POST | `/` | Submit booking request | Private |
-| GET | `/my` | Get user's bookings | Private |
-| GET | `/` | Get all bookings | Admin |
-| PATCH | `/:id/confirm` | Confirm booking | Admin |
-| PATCH | `/:id/reject` | Reject booking | Admin |
-
----
-
-
-**Sample Events** including:
-- Node.js Developer Retreat
-- Full-Stack Web Development Workshop
-- *(and more — located in Silicon Valley Innovation Center, CA)*
-
-> ⚠️ Change all passwords before deploying to production!
-
----
-
-## 🗂️ Booking Status States
-
-```
-PENDING  ──► CONFIRMED
-         └─► REJECTED
-```
-
-- **Pending** — Booking submitted, awaiting admin review
-- **Confirmed** — Admin approved, seat deducted, confirmation email sent
-- **Rejected** — Admin declined the request
-
----
-
-## 👥 Roles
-
-| Role | Capabilities |
-|------|-------------|
-| `user` | Browse events, request bookings, view own dashboard |
-| `admin` | All user capabilities + create/manage events, approve/reject bookings, view analytics |
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
----
-
-<div align="center">
-
-Made with ❤️ using the **MERN Stack**
-
-⭐ Star this repo if you found it helpful!
-
-</div>
+*Note: This diary is a proposed work plan. Update the entries according to the tasks actually completed during your internship. Only report revenue, payment, or customer insights when the corresponding data is available.*
